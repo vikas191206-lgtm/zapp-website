@@ -4,8 +4,8 @@ import { useState } from "react";
 import { createClient } from "@supabase/supabase-js";
 
 const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!
+  "https://tjjebnsmxrlnmvyocdoo.supabase.co",
+  "sb_publishable_VdQM9sjzAcPGn0eE5qxnvQ_3LXxdSVKsb_publishable_VdQM9sjzAcPGn0eE5qxnvQ_3LXxdSVK"
 );
 
 const box = "rounded-xl bg-[#101A30] p-4";

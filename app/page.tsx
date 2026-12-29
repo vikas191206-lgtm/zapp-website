@@ -100,7 +100,9 @@ export default function Home() {
           © 2026 Zapp AI
         </footer>
       </div>
+      <a href="https://wa.me/919324161963?text=Hi%20Zapp%20AI%2C%20I%20want%20to%20know%20about%20your%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" className="fixed bottom-5 right-5 z-50 rounded-full bg-[#25D366] px-5 py-3 font-semibold text-black shadow-lg">WhatsApp Us</a>
     </main>
   );
 }
+
 

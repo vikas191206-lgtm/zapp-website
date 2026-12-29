@@ -1,4 +1,5 @@
-﻿import Services from "./Services";
+﻿import Process from "./Process";
+import Services from "./Services";
 import ContactForm from "./ContactForm";
 import Wave from "./Wave";
 
@@ -69,17 +70,7 @@ export default function Home() {
 
         <Services />
 
-        <section id="process" className="py-20 text-center">
-          <h2 className="text-4xl font-bold">How We Work</h2>
-          <div className="mt-10 grid gap-6 sm:grid-cols-4">
-            {steps.map((step, i) => (
-              <div key={step} className={card}>
-                <p className="text-3xl font-bold text-[#00D9FF]">{i + 1}</p>
-                <p className="mt-2">{step}</p>
-              </div>
-            ))}
-          </div>
-        </section>
+        <Process />
 
         <section id="contact" className="py-20 text-center">
           <h2 className="text-4xl font-bold">Contact Us</h2>
@@ -104,6 +95,7 @@ export default function Home() {
     </main>
   );
 }
+
 
 
 

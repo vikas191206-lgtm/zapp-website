@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { createClient } from "@supabase/supabase-js";
@@ -23,22 +23,23 @@ export default function ContactForm() {
     const { error } = await supabase.from("contact_messages").insert(data);
     setSending(false);
     if (error) {
-      setStatus("Message nahi gaya. Dobara try karo.");
+      setStatus("Message not sent. Please try again.");
     } else {
-      setStatus("Message mil gaya. Dhanyavaad!");
+      setStatus("Message received. Thank you!");
       form.reset();
     }
   }
 
   return (
     <form onSubmit={handleSubmit} className="mx-auto mt-8 flex max-w-md flex-col gap-4">
-      <input name="name" required maxLength={100} aria-label="Naam" placeholder="Tumhara naam" className={box} />
+      <input name="name" required maxLength={100} aria-label="Name" placeholder="Your name" className={box} />
       <input name="email" type="email" required maxLength={200} aria-label="Email" placeholder="Email" className={box} />
-      <textarea name="message" required maxLength={2000} rows={4} aria-label="Message" placeholder="Apna kaam batao" className={box} />
+      <textarea name="message" required maxLength={2000} rows={4} aria-label="Message" placeholder="Tell us about your project" className={box} />
       <button disabled={sending} className="rounded-full bg-[#2563EB] p-4 font-semibold disabled:opacity-50">
-        {sending ? "Bhej rahe hain..." : "Message bhejo"}
+        {sending ? "Sending..." : "Send Message"}
       </button>
       <p aria-live="polite">{status}</p>
     </form>
   );
 }
+

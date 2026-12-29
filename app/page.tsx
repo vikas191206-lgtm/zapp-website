@@ -25,7 +25,7 @@ export default function Home() {
       <div className="relative mx-auto max-w-6xl px-5">
         <nav className="mt-5 flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-white/10 bg-white/5 px-5 py-3 backdrop-blur">
           <span className="flex items-center gap-2 text-xl font-bold">
-            <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-[#2563EB] to-[#00D9FF]">Z</span>
+            <img src="/zapp-logo.png" alt="Zapp AI logo" className="h-12 w-12" />
             ZAPP AI
           </span>
           <div className="flex flex-wrap gap-5 text-sm text-[#A7B2C5]">
@@ -103,3 +103,4 @@ export default function Home() {
     </main>
   );
 }
+

@@ -10,7 +10,7 @@ const supabase = createClient(
 
 const box = "rounded-xl bg-[#101A30] p-4";
 
-export default function ContactForm() {
+export default function ContactForm({ service = "" }: { service?: string }) {
   const [status, setStatus] = useState("");
   const [sending, setSending] = useState(false);
 
@@ -34,7 +34,7 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit} className="mx-auto mt-8 flex max-w-md flex-col gap-4">
       <input name="name" required maxLength={100} aria-label="Name" placeholder="Your name" className={box} />
       <input name="email" type="email" required maxLength={200} aria-label="Email" placeholder="Email" className={box} />
-      <textarea name="message" required maxLength={2000} rows={4} aria-label="Message" placeholder="Tell us about your project" className={box} />
+      <textarea name="message" defaultValue={service ? "Service: " + service + ". " : ""} required maxLength={2000} rows={4} aria-label="Message" placeholder="Tell us about your project" className={box} />
       <button disabled={sending} className="rounded-full bg-[#2563EB] p-4 font-semibold disabled:opacity-50">
         {sending ? "Sending..." : "Send Message"}
       </button>
@@ -42,6 +42,7 @@ export default function ContactForm() {
     </form>
   );
 }
+
 
 
 

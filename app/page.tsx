@@ -1,4 +1,5 @@
-﻿import ContactForm from "./ContactForm";
+﻿import Services from "./Services";
+import ContactForm from "./ContactForm";
 import Wave from "./Wave";
 
 const links = ["Home", "About", "Services", "Process", "Contact"];
@@ -12,7 +13,7 @@ const services = [
   { name: "AI Integration", info: "Chatbots and automation." },
 ];
 
-const steps = ["Discovery", "Design", "Build", "Launch"];
+const steps = ["Discovery", "Strategy", "Design", "Development", "Testing", "Launch", "Support"];
 
 const card = "rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur";
 
@@ -79,17 +80,7 @@ export default function Home() {
           </p>
         </section>
 
-        <section id="services" className="py-20 text-center">
-          <h2 className="text-4xl font-bold">Our Services</h2>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map((s) => (
-              <div key={s.name} className={`${card} text-left transition hover:-translate-y-1 hover:border-[#00D9FF]`}>
-                <h3 className="text-xl font-semibold">{s.name}</h3>
-                <p className="mt-2 text-[#A7B2C5]">{s.info}</p>
-              </div>
-            ))}
-          </div>
-        </section>
+        <Services />
 
         <section id="process" className="py-20 text-center">
           <h2 className="text-4xl font-bold">How We Work</h2>
@@ -116,6 +107,11 @@ export default function Home() {
     </main>
   );
 }
+
+
+
+
+
 
 
 

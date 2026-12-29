@@ -1,4 +1,5 @@
 ﻿import ContactForm from "./ContactForm";
+import Wave from "./Wave";
 
 const links = ["Home", "Services", "Process", "Contact"];
 
@@ -18,6 +19,7 @@ const card = "rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur";
 export default function Home() {
   return (
     <main className="relative min-h-screen overflow-hidden bg-[#050816] text-white">
+      <Wave />
       {/* Peeche ka blue glow */}
       <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-[#2563EB]/40 blur-[120px]" />
       <div className="pointer-events-none absolute -right-40 top-60 h-96 w-96 rounded-full bg-[#00D9FF]/25 blur-[120px]" />
@@ -104,5 +106,6 @@ export default function Home() {
     </main>
   );
 }
+
 
 

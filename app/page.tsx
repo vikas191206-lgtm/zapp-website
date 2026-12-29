@@ -2,7 +2,7 @@
 import ContactForm from "./ContactForm";
 import Wave from "./Wave";
 
-const links = ["Home", "About", "Services", "Process", "Contact"];
+const links = ["Home", "Services", "Process", "Contact", "About"];
 
 const services = [
   { name: "Website Development", info: "Fast, mobile-friendly websites." },
@@ -70,16 +70,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="about" className="py-20 text-center">
-          <h2 className="text-4xl font-bold">About Zapp AI</h2>
-          <p className="mx-auto mt-6 max-w-2xl text-[#A7B2C5]">
-            Hi, I am Vikas, the person behind Zapp AI. I help businesses grow online with websites, digital marketing and AI tools.
-          </p>
-          <p className="mx-auto mt-4 max-w-2xl text-[#A7B2C5]">
-            When you work with Zapp AI, you talk directly to the person doing the work.
-          </p>
-        </section>
-
         <Services />
 
         <section id="process" className="py-20 text-center">
@@ -99,6 +89,16 @@ export default function Home() {
           <ContactForm />
         </section>
 
+        <section id="about" className="py-20 text-center">
+          <h2 className="text-4xl font-bold">About Zapp AI</h2>
+          <p className="mx-auto mt-6 max-w-2xl text-[#A7B2C5]">
+            Hi, I am Vikas, the person behind Zapp AI. I help businesses grow online with websites, digital marketing and AI tools.
+          </p>
+          <p className="mx-auto mt-4 max-w-2xl text-[#A7B2C5]">
+            When you work with Zapp AI, you talk directly to the person doing the work.
+          </p>
+        </section>
+
         <footer className="border-t border-white/10 py-8 text-center text-sm text-[#A7B2C5]">
           © 2026 Zapp AI
         </footer>
@@ -107,6 +107,7 @@ export default function Home() {
     </main>
   );
 }
+
 
 
 

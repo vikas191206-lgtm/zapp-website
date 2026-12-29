@@ -61,10 +61,7 @@ export default function Home() {
             <p className="font-semibold">Zapp AI Toolkit</p>
             <div className="mt-5 grid grid-cols-2 gap-4">
               {services.map((s) => (
-                <div key={s.name} className="rounded-xl border border-white/10 bg-white/5 p-4 text-sm">
-                  <div className="mb-3 h-1.5 w-10 rounded-full bg-gradient-to-r from-[#2563EB] to-[#00D9FF]" />
-                  {s.name}
-                </div>
+                <a key={s.name} href={`/toolkit#${encodeURIComponent(s.name)}`} className="block rounded-xl border border-white/10 bg-white/5 p-4 text-sm hover:border-[#00D9FF]"><div className="mb-3 h-1.5 w-10 rounded-full bg-gradient-to-r from-[#2563EB] to-[#00D9FF]" />{s.name}</a>
               ))}
             </div>
           </div>
@@ -107,6 +104,7 @@ export default function Home() {
     </main>
   );
 }
+
 
 
 

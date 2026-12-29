@@ -5,7 +5,7 @@ import { createClient } from "@supabase/supabase-js";
 
 const supabase = createClient(
   "https://tjjebnsmxrlnmvyocdoo.supabase.co",
-  "sb_publishable_VdQM9sjzAcPGn0eE5qxnvQ_3LXxdSVKsb_publishable_VdQM9sjzAcPGn0eE5qxnvQ_3LXxdSVK"
+  "sb_publishable_VdQM9sjzAcPGn0eE5qxnvQ_3LXxdSVK"
 );
 
 const box = "rounded-xl bg-[#101A30] p-4";
@@ -42,4 +42,7 @@ export default function ContactForm() {
     </form>
   );
 }
+
+
+
 

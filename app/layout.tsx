@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Zapp AI",
-  description: "Digital Marketing and Web Development Agency",
+  title: "ZAPP AI | Website Development & Digital Marketing in Virar",
+  description: "ZAPP AI provides website development, SEO, digital marketing, branding and AI automation for businesses in Virar and across India.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -27,4 +27,5 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     </html>
   );
 }
+
 

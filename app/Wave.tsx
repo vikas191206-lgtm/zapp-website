@@ -11,7 +11,7 @@ export default function Wave() {
       {[0, 1, 2, 3].map((i) => (
         <svg key={i} className="wave" viewBox="0 0 2880 300" preserveAspectRatio="none" fill="none"
           style={{ top: i * 18, animationDuration: `${14 + i * 5}s` }}>
-          <path d={path} stroke={i % 2 ? "#00D9FF" : "#2563EB"} strokeWidth="2" vectorEffect="non-scaling-stroke" />
+          <path d={path} stroke={i % 2 ? "#344D75" : "#344D75"} strokeWidth="2" vectorEffect="non-scaling-stroke" />
         </svg>
       ))}
     </div>

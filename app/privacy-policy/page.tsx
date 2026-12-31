@@ -1,4 +1,4 @@
-export const metadata = { title: "Privacy Policy", description: "How ZAPP AI collects and uses your enquiry details." };
+export const metadata = { title: "Privacy Policy", description: "How ZAPP DIGITAL collects and uses your enquiry details." };
 
 const parts = [
   ["Information we collect", "When you send an enquiry we collect your name, email, phone number, optional WhatsApp number and business name, chosen service, budget and project description."],
@@ -15,13 +15,13 @@ const parts = [
 
 export default function Privacy() {
   return (
-    <main className="min-h-screen bg-[#050816] px-5 py-8 text-white">
+    <main className="min-h-screen bg-[#F1EBDD] px-5 py-8 text-[#101D35]">
       <div className="mx-auto max-w-3xl">
-        <a href="/" className="text-[#00D9FF]">← Home</a>
+        <a href="/" className="text-[#344D75]">← Home</a>
         <h1 className="mt-6 text-4xl font-bold">Privacy Policy</h1>
-        <p className="mt-2 text-[#A7B2C5]">ZAPP AI · Last updated: 30 December 2026</p>
+        <p className="mt-2 text-[#6F7480]">ZAPP DIGITAL · Last updated: 30 December 2026</p>
         {parts.map(([title, text]) => (
-          <section key={title} className="mt-6"><h2 className="text-xl font-semibold">{title}</h2><p className="mt-2 text-[#A7B2C5]">{text}</p></section>
+          <section key={title} className="mt-6"><h2 className="text-xl font-semibold">{title}</h2><p className="mt-2 text-[#6F7480]">{text}</p></section>
         ))}
         <section className="mt-6">
           <h2 className="text-xl font-semibold">Contact</h2>

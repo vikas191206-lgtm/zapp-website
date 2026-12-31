@@ -1,10 +1,10 @@
-﻿"use client";
+"use client";
 
 import { useState } from "react";
 import { createClient } from "@supabase/supabase-js";
 
 const supabase = createClient("https://tjjebnsmxrlnmvyocdoo.supabase.co", "sb_publishable_VdQM9sjzAcPGn0eE5qxnvQ_3LXxdSVK");
-const box = "w-full rounded-xl bg-[#101A30] p-4";
+const box = "w-full rounded-lg border border-[#E5E2DA] bg-white p-4 text-[#20242C]";
 const services = ["Website Development", "Web Application Development", "E-commerce Development", "SEO Optimization", "Digital Marketing", "Social Media Management", "Branding & Graphic Design", "UI/UX Design", "AI Integration & Automation", "Other"];
 const budgets = ["Not sure yet", "Under ₹10,000", "₹10,000 to ₹25,000", "₹25,000 to ₹50,000", "Above ₹50,000"];
 
@@ -37,7 +37,7 @@ export default function ContactForm({ service = "" }: { service?: string }) {
     setSending(false);
     if (error) return setStatus("Message not sent. Please try again or use WhatsApp.");
     setStatus(`Message received. Your reference is ${ref}.`);
-    setLink(`https://wa.me/919324161963?text=${encodeURIComponent(`Hi Zapp AI, my enquiry reference is ${ref} (${d.service}).`)}`);
+    setLink(`https://wa.me/919324161963?text=${encodeURIComponent(`Hi ZAPP Digital, my enquiry reference is ${ref} (${d.service}).`)}`);
     form.reset();
   }
 
@@ -55,8 +55,8 @@ export default function ContactForm({ service = "" }: { service?: string }) {
       <select name="budget" aria-label="Project budget" className={box}>{budgets.map((b) => <option key={b}>{b}</option>)}</select>
       <textarea name="message" required maxLength={2000} rows={4} aria-label="Project description" placeholder="Tell us about your project" className={box} />
       <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
-      <p className="text-sm text-[#A7B2C5]">We use these details to reply to you. Read our <a href="/privacy-policy" className="underline">Privacy Policy</a>.</p>
-      <button disabled={sending} className="rounded-full bg-[#2563EB] p-4 font-semibold disabled:opacity-50">{sending ? "Sending..." : "Send Message"}</button>
+      <p className="text-sm text-[#6F7480]">We use these details to reply to you. Read our <a href="/privacy-policy" className="underline">Privacy Policy</a>.</p>
+      <button disabled={sending} className="rounded-full bg-[#344D75] text-[#101D35] p-4 font-semibold disabled:opacity-50">{sending ? "Sending..." : "Send Project Enquiry"}</button>
       <p aria-live="polite" className="text-center">{status}</p>
       {link && <a href={link} target="_blank" rel="noopener noreferrer" className="rounded-full bg-[#25D366] p-4 text-center font-semibold text-black">Continue on WhatsApp</a>}
     </form>

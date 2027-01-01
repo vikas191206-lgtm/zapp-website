@@ -26,9 +26,12 @@ body {
 }
 
 /* zapp-light */
-:root { --background: #F1EBDD; --foreground: #20242C; color-scheme: light; }
-body { background: #F1EBDD; color: #101D35; }
+:root { --background: #FFF4E5; --foreground: #080D18; color-scheme: light; }
+body { background: #FFF4E5; color: #07162D; }
 @media (prefers-reduced-motion: no-preference) {
   main { animation: rise .5s ease-out; }
   @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
 }
+
+h1, h2, h3 { font-family: var(--font-anton), Impact, sans-serif !important; font-weight: 400 !important; letter-spacing: 0 !important; }
+html { scroll-behavior: smooth; }

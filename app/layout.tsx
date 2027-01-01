@@ -1,4 +1,5 @@
-import { Manrope } from "next/font/google";
+import { Anton } from "next/font/google";
+import { Inter } from "next/font/google";
 import { Suspense } from "react";
 import Nav from "./Nav";
 import Footer from "./Footer";
@@ -16,7 +17,9 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const manrope = Manrope({ subsets: ["latin"] });
+const manrope = Inter({ subsets: ["latin"] });
+
+const anton = Anton({ weight: "400", subsets: ["latin"], variable: "--font-anton" });
 
 export const metadata: Metadata = {
   openGraph: { siteName: "ZAPP Digital", type: "website" },
@@ -30,7 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col"><div className={manrope.className}><Suspense><Nav /></Suspense>{children}<Footer /></div></body>
+      <body className="min-h-full flex flex-col"><div className={manrope.className + " " + anton.variable}><Suspense><Nav /></Suspense>{children}<Footer /></div></body>
     </html>
   );
 }

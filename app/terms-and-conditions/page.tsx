@@ -1,4 +1,4 @@
 import { Page } from "../ui";
 export const metadata = { title: "Terms and Conditions | ZAPP DIGITAL", description: "Basic terms for using the ZAPP Digital website." };
 const terms = ["Information on this website is general and is not a binding offer.", "Scope, price, timeline, payment and support are agreed in writing for each project.", "Toolkit results are drafts and estimates. Check them before using them.", "We do not guarantee search rankings, sales or marketing results.", "Contact us on WhatsApp at +91 93241 61963 with any question about these terms."];
-export default function T() { return <Page title="Terms and Conditions" intro="Please read these before using the website."><ol className="max-w-2xl list-decimal space-y-4 pl-5 text-[#6F7480]">{terms.map((t) => <li key={t}>{t}</li>)}</ol></Page>; }
+export default function T() { return <Page title="Terms and Conditions" intro="Please read these before using the website."><ol className="max-w-2xl list-decimal space-y-4 pl-5 text-[#515A69]">{terms.map((t) => <li key={t}>{t}</li>)}</ol></Page>; }

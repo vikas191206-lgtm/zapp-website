@@ -10,9 +10,9 @@ export function generateStaticParams() {
 
 const Block = ({ title, text, list }: { title: string; text?: string; list?: string[] }) => (
   <section className="mt-6 rounded-2xl border border-[#E5E2DA] bg-white p-6">
-    <h2 className="text-xl font-semibold text-[#344D75]">{title}</h2>
-    {text && <p className="mt-2 text-[#6F7480]">{text}</p>}
-    {list && <ul className="mt-2 list-disc pl-5 text-[#6F7480]">{list.map((i) => <li key={i}>{i}</li>)}</ul>}
+    <h2 className="text-xl font-semibold text-[#1764F5]">{title}</h2>
+    {text && <p className="mt-2 text-[#515A69]">{text}</p>}
+    {list && <ul className="mt-2 list-disc pl-5 text-[#515A69]">{list.map((i) => <li key={i}>{i}</li>)}</ul>}
   </section>
 );
 
@@ -23,7 +23,7 @@ async function Detail({ params }: { params: Promise<{ slug: string }> }) {
   return (
     <>
       <h1 className="mt-8 text-4xl font-bold">{s.name}</h1>
-      <p className="mt-3 text-lg text-[#6F7480]">{s.short}</p>
+      <p className="mt-3 text-lg text-[#515A69]">{s.short}</p>
       <Block title="What is this service?" text={s.what} />
       <Block title="Why does your business need it?" text={s.why} />
       <Block title="Problems it solves" list={s.problems} />
@@ -41,7 +41,7 @@ async function Detail({ params }: { params: Promise<{ slug: string }> }) {
       </div>
       <section className="mt-12 text-center">
         <h2 className="text-3xl font-bold">{s.cta}</h2>
-        <p className="mt-2 text-[#6F7480]">Every business has different requirements. Ask for a customized quotation.</p>
+        <p className="mt-2 text-[#515A69]">Every business has different requirements. Ask for a customized quotation.</p>
         <ContactForm service={s.name} />
         <a href={`https://wa.me/919324161963?text=${encodeURIComponent("Hi ZAPP Digital, I need help with " + s.name)}`} target="_blank" rel="noopener noreferrer" className="inline-block rounded-xl bg-[#25D366] px-5 py-3 font-semibold text-black">Chat on WhatsApp</a>
       </section>
@@ -51,9 +51,9 @@ async function Detail({ params }: { params: Promise<{ slug: string }> }) {
 
 export default function Page({ params }: { params: Promise<{ slug: string }> }) {
   return (
-    <main className="min-h-screen bg-[#F1EBDD] px-5 py-8 text-[#101D35]">
+    <main className="min-h-screen bg-[#FFF4E5] px-5 py-8 text-[#07162D]">
       <div className="mx-auto max-w-3xl">
-        <Link href="/services" className="text-[#344D75]">← All services</Link>
+        <Link href="/services" className="text-[#1764F5]">← All services</Link>
         <Suspense fallback={<p className="mt-8">Loading...</p>}>
           <Detail params={params} />
         </Suspense>

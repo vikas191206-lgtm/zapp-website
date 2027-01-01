@@ -15,13 +15,13 @@ const parts = [
 
 export default function Privacy() {
   return (
-    <main className="min-h-screen bg-[#F1EBDD] px-5 py-8 text-[#101D35]">
+    <main className="min-h-screen bg-[#FFF4E5] px-5 py-8 text-[#07162D]">
       <div className="mx-auto max-w-3xl">
-        <a href="/" className="text-[#344D75]">← Home</a>
+        <a href="/" className="text-[#1764F5]">← Home</a>
         <h1 className="mt-6 text-4xl font-bold">Privacy Policy</h1>
-        <p className="mt-2 text-[#6F7480]">ZAPP DIGITAL · Last updated: 30 December 2026</p>
+        <p className="mt-2 text-[#515A69]">ZAPP DIGITAL · Last updated: 30 December 2026</p>
         {parts.map(([title, text]) => (
-          <section key={title} className="mt-6"><h2 className="text-xl font-semibold">{title}</h2><p className="mt-2 text-[#6F7480]">{text}</p></section>
+          <section key={title} className="mt-6"><h2 className="text-xl font-semibold">{title}</h2><p className="mt-2 text-[#515A69]">{text}</p></section>
         ))}
         <section className="mt-6">
           <h2 className="text-xl font-semibold">Contact</h2>

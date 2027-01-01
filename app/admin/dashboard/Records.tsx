@@ -51,7 +51,7 @@ export default function Records({ module }: { module: string }) {
       </form>
       {items.map((x) => (
         <div key={x.id} className="mt-3 rounded-xl bg-white p-4">
-          <b>{x.title}</b> <span className="rounded-full bg-[#F1EBDD] px-3 py-1 text-sm">{x.status}{x.published ? " · Published" : ""}</span>
+          <b>{x.title}</b> <span className="rounded-full bg-[#FFF4E5] px-3 py-1 text-sm">{x.status}{x.published ? " · Published" : ""}</span>
           <p className="mt-2 whitespace-pre-wrap">{x.details}</p>
           <button className="mr-4 underline" onClick={() => setEdit(x)}>Edit</button>
           <button className="text-red-700 underline" onClick={() => remove(x.id)}>Delete</button>

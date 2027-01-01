@@ -44,7 +44,7 @@ export default function Enquiries() {
   return (
       <div>
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-          {["Total", "New", "Contacted", "Converted"].map((s) => <div key={s} className="rounded-xl bg-white p-4"><p className="text-3xl font-bold">{s === "Total" ? rows.length : rows.filter((r) => r.status === s).length}</p><p className="text-sm text-[#666B75]">{s}</p></div>)}
+          {["Total", "New", "Contacted", "Converted"].map((s) => <div key={s} className="rounded-xl bg-white p-4"><p className="text-3xl font-bold">{s === "Total" ? rows.length : rows.filter((r) => r.status === s).length}</p><p className="text-sm text-[#515A69]">{s}</p></div>)}
         </div>
         <div className="mt-6 flex flex-wrap gap-3">
           <input aria-label="Search" placeholder="Search name, phone, service" className={field + " max-w-xs"} value={q} onChange={(e) => setQ(e.target.value)} />

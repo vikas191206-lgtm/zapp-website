@@ -65,17 +65,17 @@ export default function Toolkit() {
   const box = "w-full rounded-xl bg-white p-3";
 
   return (
-    <main className="min-h-screen bg-[#F1EBDD] px-5 py-8 text-[#101D35]">
+    <main className="min-h-screen bg-[#FFF4E5] px-5 py-8 text-[#07162D]">
       <div className="mx-auto max-w-5xl">
-        <a href="/" className="text-[#344D75]">← Home</a>
+        <a href="/" className="text-[#1764F5]">← Home</a>
         <h1 className="mt-6 text-4xl font-bold">ZAPP DIGITAL TOOLKIT</h1>
-        <p className="mt-3 text-[#6F7480]">Powerful Digital Tools to Build, Grow and Automate Your Business.</p>
+        <p className="mt-3 text-[#515A69]">Powerful Digital Tools to Build, Grow and Automate Your Business.</p>
 
         {open ? (
-          <section className="mt-8 rounded-3xl border border-[#344D75]/30 bg-white p-6">
+          <section className="mt-8 rounded-3xl border border-[#1764F5]/30 bg-white p-6">
             <button className={btn} onClick={() => { setOpen(null); reset(); }}>← All tools</button>
             <h2 className="mt-5 text-2xl font-bold">{open.name}</h2>
-            <p className="text-[#6F7480]">{open.info}</p>
+            <p className="text-[#515A69]">{open.info}</p>
             <form className="mt-5 space-y-3" onSubmit={(e) => {
               e.preventDefault();
               setMsg("");
@@ -90,11 +90,11 @@ export default function Toolkit() {
                 </label>
               ))}
               <div className="flex gap-3">
-                <button className="rounded-xl bg-[#344D75] text-[#101D35] px-5 py-2 font-semibold">Generate</button>
+                <button className="rounded-xl bg-[#1764F5] text-[#07162D] px-5 py-2 font-semibold">Generate</button>
                 <button type="button" className={btn} onClick={reset}>Reset</button>
               </div>
             </form>
-            <p aria-live="polite" className="mt-3 text-[#344D75]">{msg}</p>
+            <p aria-live="polite" className="mt-3 text-[#1764F5]">{msg}</p>
             {out && (
               <div className="mt-4">
                 <div className="mb-3 flex gap-2">{out.match(/#[0-9a-f]{6}\b/g)?.map((c, i) => <span key={i} title={c} className="h-12 w-12 rounded-lg border border-[#E5E2DA]" style={{ background: c }} />)}</div>
@@ -111,15 +111,15 @@ export default function Toolkit() {
             <input aria-label="Search tools" placeholder="Search tools" className={box + " mt-8"} value={q} onChange={(e) => setQ(e.target.value)} />
             <div className="mt-4 flex flex-wrap gap-2">
               {["All", ...tools.map((t) => t.cat)].map((c) => (
-                <button key={c} onClick={() => setCat(c)} className={btn + (cat === c ? " bg-[#344D75] text-[#101D35]" : "")}>{c}</button>
+                <button key={c} onClick={() => setCat(c)} className={btn + (cat === c ? " bg-[#1764F5] text-[#07162D]" : "")}>{c}</button>
               ))}
             </div>
             <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {list.map((t) => (
-                <button key={t.name} onClick={() => setOpen(t)} className="rounded-2xl border border-[#E5E2DA] bg-white p-5 text-left hover:border-[#344D75]">
-                  <span className="text-xs text-[#344D75]">{t.cat}</span>
+                <button key={t.name} onClick={() => setOpen(t)} className="rounded-2xl border border-[#E5E2DA] bg-white p-5 text-left hover:border-[#1764F5]">
+                  <span className="text-xs text-[#1764F5]">{t.cat}</span>
                   <span className="mt-2 block text-lg font-semibold">{t.name}</span>
-                  <span className="mt-1 block text-sm text-[#6F7480]">{t.info}</span>
+                  <span className="mt-1 block text-sm text-[#515A69]">{t.info}</span>
                 </button>
               ))}
             </div>
